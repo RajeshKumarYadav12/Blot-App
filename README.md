@@ -1,4 +1,4 @@
-# Blog API
+# Blog APP
 
 A simple **RESTful Blog API** built with **Node.js and Express.js**.  
 This project implements full **CRUD operations**, basic **input validation**, and **file-based persistence** using a local `posts.json` file.
