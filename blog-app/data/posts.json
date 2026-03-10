@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Updated: Getting Started with Node.js",
+    "content": "Updated content here.",
+    "author": "John Doe",
+    "createdAt": "2025-12-11T10:30:00.000Z",
+    "updatedAt": "2026-03-10T17:58:53.075Z"
+  },
+  {
+    "id": 2,
+    "title": "Understanding REST APIs - Revised",
+    "content": "REST (Representational State Transfer) is an architectural style for designing networked applications. RESTful APIs use standard HTTP methods — GET, POST, PUT, DELETE — to perform CRUD operations on resources. Statelessness, uniform interface, and layered system are its core constraints.",
+    "author": "Jane Smith",
+    "createdAt": "2025-12-12T08:00:00.000Z",
+    "updatedAt": "2026-03-10T17:59:24.461Z"
+  },
+  {
+    "id": 3,
+    "title": "Express.js Middleware Explained",
+    "content": "Middleware functions in Express.js have access to the request object, the response object, and the next middleware function. They can execute code, modify req/res, end the cycle, or pass control to the next function. Common examples include body parsers, loggers, and authentication guards.",
+    "author": "John Doe",
+    "createdAt": "2025-12-13T14:45:00.000Z",
+    "updatedAt": "2025-12-13T14:45:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "My New Blog Post",
+    "content": "This is the content of my new blog post.",
+    "author": "Alice",
+    "createdAt": "2026-03-10T17:55:49.038Z",
+    "updatedAt": "2026-03-10T17:55:49.038Z"
+  }
+]
